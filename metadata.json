@@ -1,0 +1,5 @@
+{
+  "name": "DSA Master (Dart Edition)",
+  "description": "A structured day-wise Data Structures & Algorithms learning platform. Tracks progress on popular LeetCode questions and uses AI to explain tricks, patterns, and solutions specifically in Dart.",
+  "requestFramePermissions": []
+}
